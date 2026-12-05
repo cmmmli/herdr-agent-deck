@@ -68,6 +68,11 @@ Pains met while orchestrating, and what the deck does about each:
 
 ## Next (not started)
 
+Gallery listing at herdr.dev/mods, after a few days of daily use (decided 2026-12-06): write
+`RECIPE.md` from the real behaviour, shoot `preview.png` with `scripts/fake-agent.sh` agents only,
+reread `docs/research/prior-art.md` for tone toward other authors, then add the repo topic
+`herdr-mod`. Before that: press the real keys once, and see one real blocked agent on the deck.
+
 Always-on counter (floating pill in a cloned layout, opt-in), activity timeline via an
 `hc events` recorder, PR/CI badges, grouping by project, snooze, inline reply to blocked agents,
 a Home repo convention for orchestrators to set `deck.task` / `deck.wait` on their workers.
